@@ -1,6 +1,6 @@
 # QART-0012 — Single-enclosure composition
 
-- **Status:** Direction selected by owner; contract proposal under review
+- **Status:** Alternatives resolved by owner-accepted [ADR-0011](ADR-0011-single-enclosure.md); effective upon qualified landing; exact values remain candidates
 - **Date:** 2026-12-08
 - **Proposal:** [RFC-0012](RFC-0012-single-enclosure.md)
 
@@ -17,4 +17,4 @@ How can Phyllotaxis reduce boxes within boxes while retaining useful hierarchy, 
 | Prohibit nested DOM containers or every nested CSS border | Easy mechanical check | Rejected: breaks valid layout, tables, controls and focus; poor proxy for appearance |
 | Add new material tokens and generic Card API | Potential reuse | Deferred: no demonstrated insufficiency of existing seams |
 
-Keep the flat-first framework baseline, preserve legitimate peers and separators, and qualify coherent Micrantha-local rounding rather than freeze a new stable scale. [RFC-0012](RFC-0012-single-enclosure.md) specifies the candidate and remaining review.
+Keep the flat-first framework baseline, preserve legitimate peers and separators, and qualify coherent Micrantha-local rounding rather than freeze a new stable scale. [RFC-0012](RFC-0012-single-enclosure.md) specifies the accepted direction, illustrative values and remaining qualification.

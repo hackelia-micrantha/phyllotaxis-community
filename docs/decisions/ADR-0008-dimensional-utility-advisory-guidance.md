@@ -9,7 +9,7 @@
 
 **Related owner-accepted decision (2026-12-08; effective upon qualified landing):** [ADR-0010](ADR-0010-dubnium-utility-default.md). The historical advisory-only decision remains unchanged. The instance-level direction does not promote stable material APIs or certify the earlier evidence.
 
-**Proposed related refinement:** [RFC-0012](RFC-0012-single-enclosure.md) and [draft ADR-0011](ADR-0011-single-enclosure.md) distinguish visual enclosures from structural nesting. This link does not change the historical decision or its evidence before qualified acceptance.
+**Related owner-accepted refinement (2026-12-08; effective upon qualified landing):** [ADR-0011](ADR-0011-single-enclosure.md) and [RFC-0012](RFC-0012-single-enclosure.md) distinguish visual enclosures from structural nesting and require consistent ordinary decorative borders. The historical decision and its evidence are preserved; the refinement governs new or materially revised compositions only after qualified landing.
 
 ## Context
 

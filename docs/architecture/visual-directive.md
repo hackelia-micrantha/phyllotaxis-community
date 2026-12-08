@@ -52,7 +52,7 @@ These are defaults, not absolute prohibitions. A deviation should correspond to 
 
 ## Single-enclosure composition
 
-**Proposed refinement; effective only after [ADR-0011](../decisions/ADR-0011-single-enclosure.md) is accepted and qualified.**
+**Owner-accepted refinement under [ADR-0011](../decisions/ADR-0011-single-enclosure.md); effective only upon qualified landing.**
 
 Across Utility and Editorial, a content group may have zero or one decorative visual enclosure along a content ancestor path. Structural HTML and layout nesting are not restricted by this visual rule; existing semantic and accessibility contracts still apply: nested sections, grids and stacks need not have visual chrome. Do not place a separately boxed content group inside another boxed content group; choose the meaningful outer or inner boundary and remove the redundant treatment. Adjacent peer enclosures and shared table/grid separators remain valid when justified. Space, headings and alignment should distinguish internal concepts before another border is considered.
 
@@ -60,7 +60,7 @@ A visual enclosure is a perceptible enclosing surface, whether formed by a perim
 
 Across both profiles, keep ordinary decorative border width, style and scheme-aware color treatment consistent within each coherent surface, using the existing semantic border role where appropriate. Keep accessibility and state-specific treatments separate. For the Micrantha instance, prefer a coherent, softer radius scale rather than unrelated local values. Candidate values for paired review are defined in [RFC-0012](../decisions/RFC-0012-single-enclosure.md); they are not new stable Chroma roles or framework defaults.
 
-Apply the rule to new or materially revised compositions after acceptance. Existing accepted layouts are not automatically invalidated or migrated. Interpretive review remains human-led; no fail-closed heuristic or automated rewrite is implied.
+Apply the rule to new or materially revised compositions after qualified landing. Existing accepted layouts are not automatically invalidated or migrated. Interpretive review remains human-led; no fail-closed heuristic or automated rewrite is implied.
 
 ## Interaction motion
 

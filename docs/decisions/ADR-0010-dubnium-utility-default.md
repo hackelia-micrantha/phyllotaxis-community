@@ -7,7 +7,7 @@
 - **Supersedes:** None; [ADR-0003](ADR-0003-utility-composition-patterns.md) and [ADR-0008](ADR-0008-dimensional-utility-advisory-guidance.md) remain governing
 - **Proposal:** [RFC-0011](RFC-0011-dubnium-utility-default.md); alternatives in [QART-0011](QART-0011-dubnium-utility-default.md)
 
-**Proposed related refinement:** [RFC-0012](RFC-0012-single-enclosure.md) and [draft ADR-0011](ADR-0011-single-enclosure.md) distinguish visual enclosures from structural nesting. This link does not change the historical decision or its evidence before qualified acceptance.
+**Related owner-accepted refinement (2026-12-08; effective upon qualified landing):** [ADR-0011](ADR-0011-single-enclosure.md) and [RFC-0012](RFC-0012-single-enclosure.md) distinguish visual enclosures from structural nesting and require consistent ordinary decorative borders. The historical decision and its evidence are preserved; the refinement governs new or materially revised compositions only after qualified landing.
 
 ## Context
 

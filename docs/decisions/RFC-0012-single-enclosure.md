@@ -1,13 +1,13 @@
 # RFC-0012 — Single-enclosure composition and consistent borders
 
-- **Status:** Proposed; owner-directed design refinement, not implemented
+- **Status:** Design direction accepted by the owner in [ADR-0011](ADR-0011-single-enclosure.md); effective upon qualified landing; exact values remain candidates; not implemented
 - **Date:** 2026-12-08
 - **Alternatives:** [QART-0012](QART-0012-single-enclosure.md)
-- **Decision candidate:** [ADR-0011](ADR-0011-single-enclosure.md)
+- **Decision:** [ADR-0011](ADR-0011-single-enclosure.md)
 
 ## Outcome
 
-Adopt the shared composition rule in the [visual directive](../architecture/visual-directive.md#single-enclosure-composition) with consistent ordinary decorative borders across profiles and more rounded visual treatment for the Micrantha instance. The rule is about perceived enclosure depth, not DOM nesting, and applies to new or materially revised compositions after acceptance. Neither profile must use cards.
+Adopt the shared composition rule in the [visual directive](../architecture/visual-directive.md#single-enclosure-composition) with consistent ordinary decorative borders across profiles and more rounded visual treatment for the Micrantha instance. The rule is about perceived enclosure depth, not DOM nesting, and applies to new or materially revised compositions after qualified landing. Neither profile must use cards.
 
 | Composition | Review disposition |
 | --- | --- |
@@ -54,4 +54,4 @@ Reuse the [existing B1–B3 fixture and evaluation plan](../architecture/dimensi
 - Record unsupported real zoom/text-only resize, physical Safari and assistive-technology conditions honestly; preserve existing independent human hierarchy review [#63](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/63), Safari [#76](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/76), text growth [#98](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/98) and actual-consumer [#87](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/87)/[#101](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/101) evidence gates.
 - Record paired visual evidence and any CSS/bundle/layout cost using existing mechanisms. Automated checks do not prove human visual preference or integrated WCAG conformance.
 
-Contract acceptance requires exact-head documentation CI, independent review and accountable owner acceptance before qualified landing. Implementation requires separate authority and accepted immutable contract identity. Visual/consumer acceptance, merge, release and deployment remain separate.
+The accountable owner accepted the direction, not the exact illustrative values, on 2026-12-08. Qualified landing still requires exact-head documentation CI, independent review and separate merge authority. Implementation requires separate authority and accepted immutable contract identity. Visual/consumer acceptance, merge, release and deployment remain separate.
