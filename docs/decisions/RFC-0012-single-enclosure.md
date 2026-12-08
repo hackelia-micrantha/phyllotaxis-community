@@ -7,7 +7,7 @@
 
 ## Outcome
 
-Adopt the shared composition rule in the [visual directive](../architecture/visual-directive.md#single-enclosure-composition) and apply consistent, more rounded visual treatment to the Micrantha instance. The rule is about perceived enclosure depth, not DOM nesting, and applies to new or materially revised compositions after acceptance. Neither profile must use cards.
+Adopt the shared composition rule in the [visual directive](../architecture/visual-directive.md#single-enclosure-composition) with consistent ordinary decorative borders across profiles and more rounded visual treatment for the Micrantha instance. The rule is about perceived enclosure depth, not DOM nesting, and applies to new or materially revised compositions after acceptance. Neither profile must use cards.
 
 | Composition | Review disposition |
 | --- | --- |

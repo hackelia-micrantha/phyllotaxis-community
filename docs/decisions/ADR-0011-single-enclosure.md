@@ -9,9 +9,9 @@
 
 ## Proposed decision
 
-Accept the [single-enclosure rule in the visual directive](../architecture/visual-directive.md#single-enclosure-composition) for new and materially revised compositions across Utility and Editorial. Prefer zero or one decorative visual enclosure per content ancestor path; structural nesting, independently justified peer regions and shared separators remain permitted. Actual buttons and necessary functional control, focus and state boundaries retain their affordances. Use space and semantic hierarchy before redundant decoration.
+Accept the [single-enclosure rule in the visual directive](../architecture/visual-directive.md#single-enclosure-composition) for new and materially revised compositions across Utility and Editorial. Allow at most one decorative visual enclosure per content ancestor path; structural nesting, independently justified peer regions and shared separators remain permitted. Actual buttons and necessary functional control, focus and state boundaries retain their affordances. Use space and semantic hierarchy before redundant decoration.
 
-For the Micrantha instance, qualify consistent ordinary border treatment and a coherent softer radius scale using RFC-0012's illustrative values. Exact values require paired visual acceptance; do not add stable tokens, components or runtime carriers. Preserve the flat-first framework baseline and existing valid consumers without compulsory migration.
+Require consistent ordinary decorative border treatment across profiles as specified in the visual directive. For the Micrantha instance, qualify a coherent softer radius scale and ordinary border values using RFC-0012's illustrative values. Exact values require paired visual acceptance; do not add stable tokens, components or runtime carriers. Preserve the flat-first framework baseline and existing valid consumers without compulsory migration.
 
 ## Consequences and authority
 
