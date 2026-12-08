@@ -1,6 +1,6 @@
 # Phyllotaxis visual profiles
 
-Status: **Accepted profile boundary; proposed Utility composition revision under [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md), pending acceptance and landing. Existing implementation validation does not establish the new appearance.**
+Status: **Accepted boundary; core Venation/Chroma/Lamina implementation and representative validation complete**  
 
 ## Decision
 
@@ -8,16 +8,20 @@ Phyllotaxis is one design system with multiple **semantic visual profiles**, not
 
 The initial profiles are:
 
-- **Utility** — the default profile: Dubnium-referenced, content-first, with intentional section separation, selective muted rounded groups and flat dense regions.
+- **Utility** — the default profile: minimal, utilitarian, information-dense, and intentionally reminiscent of late-1990s web interfaces and Craigslist.
 - **Editorial** — a richer media/blog profile for long-form reading, narrative, imagery, and publishing surfaces.
 
 The governing default remains:
 
-> **Space and hierarchy before additional effects; native affordances and modern capability throughout.**
+> **1990s in visual character, not in capability.**
 
 Editorial is not an exception that weakens that rule. It is a bounded, purpose-specific profile selected because a surface is genuinely editorial or media-oriented.
 
 Public APIs should use semantic profile names such as `utility` and `editorial`. Site or personal brand names such as `micrantha`, `craigslist`, or `ryanjennings` do not belong in stable Phyllotaxis contracts.
+
+## Instance direction
+
+**Proposed [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md):** Craigslist and the late-1990s web remain inspirations for Phyllotaxis itself: direct, lightweight, content-first, native-affordance-oriented presentation with modern capability. Dubnium is the visual reference for the **Micrantha instance of Phyllotaxis**, not a replacement for that foundation or a new semantic profile. Here, instance means an organization's chosen composition and visual values using supported seams; it is not a new runtime carrier, public API, plugin or host-name-based profile selection. Micrantha's Utility expression should naturally reproduce Dubnium's intentional section rhythm, muted rounded groups and flat dense regions through shared instance-level composition rather than per-site overrides. Other instances need not reproduce Micrantha's appearance.
 
 ## Selection rule
 
@@ -109,8 +113,8 @@ Prefer:
 
 - system/browser-native typography;
 - obvious links and controls;
-- intentional major-region separation with compact readable related content;
-- restrained color, including selective low-chroma rounded groups where they improve scanning;
+- compact readable information density;
+- restrained color, including bounded low-chroma section rhythm where it improves scanning;
 - simple borders and separators, including contiguous border-sharing information grids;
 - limited radii and elevation;
 - normal document flow;
@@ -223,7 +227,7 @@ When reviewing a visual-profile proposal:
 5. keep host/brand-specific identity outside reusable APIs;
 6. treat existing site CSS/framework structure as evidence, not contract;
 7. prefer the smallest profile-specific surface that satisfies the editorial need;
-8. for Utility, choose intentional section rhythm, flat separators or selective bounded groups according to hierarchy; avoid indiscriminate card chrome.
+8. for Utility, prefer flat section rhythm and shared separators over independent card chrome when visual grouping is needed.
 
 ## Current implementation status
 

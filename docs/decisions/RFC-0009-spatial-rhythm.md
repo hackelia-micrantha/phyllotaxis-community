@@ -9,7 +9,7 @@
 - **Experimental browser evidence:** [Review plan](../architecture/spatial-rhythm-review-plan.md)
 - **Tracking:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 
-**Related proposed decision (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md) prioritizes existing scale/primitive composition for the default identity correction. This opt-in section role remains unaccepted; no new token or density carrier is implied.
+**Related proposed decision (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md) prioritizes existing scale and composition for the Micrantha instance. The framework baseline and this opt-in section-role proposal remain unchanged; no new token or density carrier is implied.
 
 ## Proposal
 
@@ -58,7 +58,7 @@ The [consumer survey](../architecture/spatial-rhythm-consumer-survey.md) demonst
 
 ### Density, themes and appearance
 
-The experimental compact/comfortable/spacious specimens prove only that distinct local spacing policies can be compared. They do **not** establish a public `data-phyllotaxis-density` carrier, inheritance semantics or three stable modes. This RFC defers density selection: host consumers may opt into documented, coherent CSS overrides of existing semantic values, while `utility|editorial` and light/dark continue to resolve independently. The historical accepted baseline remains compact and flat-first until a successor decision is accepted; proposed ADR-0010 changes composition preference, not the scale or density interface.
+The experimental compact/comfortable/spacious specimens prove only that distinct local spacing policies can be compared. They do **not** establish a public `data-phyllotaxis-density` carrier, inheritance semantics or three stable modes. This RFC defers density selection: host consumers may opt into documented, coherent CSS overrides of existing semantic values, while `utility|editorial` and light/dark continue to resolve independently. The accepted Utility default remains compact and flat-first, not silently changed to spacious.
 
 The proposal makes **spacious composition possible through deliberate role selection and consumer overrides**, not by indiscriminately multiplying all gaps, form controls, table cells and paragraphs.
 

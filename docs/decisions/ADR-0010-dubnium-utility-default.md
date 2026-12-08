@@ -1,10 +1,10 @@
-# ADR-0010 — Dubnium-referenced default Utility composition
+# ADR-0010 — Micrantha instance visual direction
 
 - **Status:** Proposed decision; pending independent review, owner acceptance and landing
 - **Date:** 2026-12-08
 - **Decision owners:** Phyllotaxis public contract authority
-- **Scope:** Default visual composition direction, not a new stable interface or shipped appearance
-- **Proposed partial supersession:** [ADR-0003](ADR-0003-utility-composition-patterns.md) and [ADR-0008](ADR-0008-dimensional-utility-advisory-guidance.md), only as specified below
+- **Scope:** Micrantha instance composition direction; no framework-wide default change, new stable interface or shipped appearance
+- **Supersedes:** None; [ADR-0003](ADR-0003-utility-composition-patterns.md) and [ADR-0008](ADR-0008-dimensional-utility-advisory-guidance.md) remain governing
 - **Proposal:** [RFC-0011](RFC-0011-dubnium-utility-default.md); alternatives in [QART-0011](QART-0011-dubnium-utility-default.md)
 
 ## Context
@@ -13,7 +13,9 @@ The current [Dubnium reference source](https://github.com/hackelia-micrantha/dub
 
 ## Proposed decision
 
-Upon acceptance and landing, Utility remains the implicit, task-oriented profile. Its default composition direction is the Dubnium-referenced rule in the [visual directive](../architecture/visual-directive.md): clear native affordances, intentional section separation, selective muted and rounded content surfaces, and flat secondary or dense information regions. Space and hierarchy precede additional effects. Minimal document-like compositions remain valid; do not require a card for every region. Editorial remains a distinct content-purpose profile, not a cosmetic variant.
+Upon acceptance and landing, Utility remains the implicit, task-oriented profile. Craigslist and the late-1990s web remain inspirations for Phyllotaxis itself: direct, lightweight, content-first, native-affordance-oriented presentation with modern capability. Dubnium is the visual reference for the **Micrantha instance of Phyllotaxis**, not a replacement for that foundation or a new semantic profile. Here, instance means an organization's chosen composition and visual values using supported seams; it is not a new runtime carrier, public API, plugin or host-name-based profile selection. Micrantha's Utility expression should naturally reproduce Dubnium's intentional section rhythm, muted rounded groups and flat dense regions through shared instance-level composition rather than per-site overrides. Other instances need not reproduce Micrantha's appearance.
+
+The [visual directive](../architecture/visual-directive.md) retains the framework baseline. Minimal document-like compositions remain valid; do not require a card for every region. Editorial remains a distinct content-purpose profile, not a cosmetic variant.
 
 1. **Composition before token expansion.** Retain current Chroma v1 values, role names, inspection schema and profile/scheme carriers. Use existing Venation Container, Stack, Grid and Cluster semantics. Compare major-region xl separation (including adjacent padding) and lg peer gaps with the reference; preserve existing compact internal gaps, dense layouts and primitive defaults.
 2. **Selective grouping, not decorative wrappers.** Evaluate native titled groups with lg inset, approximately 0.75rem radius, existing neutral surface role, visible heading and normal links. Static content must not acquire a clickable appearance, movement, focusability or invented ARIA roles. This is a composition candidate, not a stable component, CSS selector, token or prop contract.
@@ -21,18 +23,18 @@ Upon acceptance and landing, Utility remains the implicit, task-oriented profile
 4. **Preserve capability and interaction authority.** [ADR-0004](ADR-0004-accessibility-capability-floor.md), [accessibility requirements](../requirements/accessibility.md), [ADR-0005](ADR-0005-interaction-motion.md) and [interaction motion](../architecture/interaction-motion.md) remain governing. Gloss, bevel, elevation and gradient remain optional advisory treatments, not required defaults.
 5. **No automatic migration.** Existing flat Utility consumers remain conforming; no Cambium rewrite, CLI enforcement, stable schema change, global style override or release follows from this decision alone.
 
-## Supersession boundary
+## Authority boundary
 
-Upon acceptance, replace only ADR-0003 rules 1–2's preferential flat-only/shared-separator treatment where purposeful bounded groups and section space better communicate hierarchy. Preserve the remaining rules, compatibility, evidence and native semantics. ADR-0008 rule 1's flat-first preference and statements retaining that preference are superseded only for the new composition direction; its advisory-only status, rules 2–8, descriptive treatment names, prior evidence, unsupported observations and lack of human sign-off remain unchanged. Historical records retain their original wording and verdicts with explicit successor links. No prior experiment is retroactively certified.
+ADR-0003 and ADR-0008 retain their original framework guidance, advisory status, rules, compatibility and evidence. Micrantha's instance expression uses the existing product/semantic deviation boundary, not a blanket change to Utility's framework baseline. Historical records retain original wording and verdicts with related-decision links. No prior experiment is retroactively certified, and no stable material API is accepted.
 
 [SPACE-001](../requirements/spatial-rhythm.md) and [RFC-0009](RFC-0009-spatial-rhythm.md) remain proposed. This decision promotes intentional separation using existing scale and composition, not the proposed section role, new density API or closure of actual-consumer evidence gates. ADR-0009's authored-text boundary is unaffected.
 
 ## Consequences and qualification
 
-The direction reduces pressure to duplicate site-specific CSS while retaining existing stable interfaces. It does not yet prove that those interfaces are sufficient; a missing shared surface seam remains a decision gate. Reuse existing gallery and built-package verification; compare control, pinned reference and package candidate with equivalent semantics at 320/375/768/1280 CSS px, Utility/Editorial, automatic and explicit schemes, dense status and prose, keyboard/focus, text growth, real zoom where supported, forced colors, reduced motion, contrast against actual surfaces, and bundle/layout cost. Keep source observations, static fixtures, private package evidence, released package gallery and actual consumer evidence distinct.
+The direction reduces pressure to duplicate site-specific CSS while retaining existing stable interfaces. It does not yet prove that those interfaces are sufficient; a missing shared surface seam remains a decision gate. Reuse existing gallery and built-package verification; compare unchanged framework control, pinned reference and Micrantha instance package candidate with equivalent semantics at 320/375/768/1280 CSS px, Utility/Editorial, automatic and explicit schemes, dense status and prose, keyboard/focus, text growth, real zoom where supported, forced colors, reduced motion, contrast against actual surfaces, and bundle/layout cost. Keep source observations, static fixtures, private package evidence, released package gallery and actual consumer evidence distinct.
 
 The complete RFC-0011 qualification criteria remain required. Preserve [#63](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/63), [#98](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/98), [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79), [#87](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/87), [#101](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/101) and [#61](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/61) evidence boundaries. Unsupported physical Safari, real zoom and assistive-technology observations are not passed. No publication of unreleased implementation in public CI. The historical immutable alpha.2 is unchanged.
 
 ## Activation and acceptance boundary
 
-This draft proposes a durable composition decision. The revised directive and profile text in this candidate describe the target upon acceptance; the accepted main contract governs until an independently reviewed owner-approved successor is landed. Implementation requires separate authority, the immutable accepted public revision and any necessary separately reviewed interface contract. Independent exact-head implementation qualification, consumer review, merge, package publication and deployment remain separate gates. No implementation, merge, package publication or deployment is authorized by preparing this ADR.
+This draft proposes a durable composition decision. The added instance-direction text describes the target upon acceptance; the accepted framework baseline remains unchanged. The accepted main contract governs until an independently reviewed owner-approved decision is landed. Implementation requires separate authority, the immutable accepted public revision and any necessary separately reviewed interface contract. Independent exact-head implementation qualification, consumer review, merge, package publication and deployment remain separate gates. No implementation, merge, package publication or deployment is authorized by preparing this ADR.

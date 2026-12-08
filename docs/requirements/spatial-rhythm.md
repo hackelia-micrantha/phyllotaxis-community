@@ -6,13 +6,13 @@
 - **Design issue:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 - **Options analysis:** [QART-0009](../decisions/QART-0009-spatial-rhythm.md)
 
-**Related proposed decision (2026-12-08):** [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md) proposes intentional major-region separation using existing values and primitives. SPACE-001 remains proposed; the actual-consumer evidence gates and scale/API decision remain open.
+**Related proposed decision (2026-12-08):** [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md) evaluates intentional major-region separation for the Micrantha instance using current values and primitives. SPACE-001 remains proposed; actual-consumer evidence and scale/API gates remain open.
 
 ## Intent
 
 **Space is a first-class design-system concern, not a collection of incidental margins.** Phyllotaxis should give designers and consumers a small, predictable vocabulary for intentional negative space, grouping, content breathing room, and information density.
 
-Spatial rhythm communicates which things belong together, which are distinct, and where attention should move. It must remain usable with both minimal or selectively grouped Utility presentation and more expressive Editorial presentation, independently of color scheme, gloss, shadows, radii, and motion.
+Spatial rhythm communicates which things belong together, which are distinct, and where attention should move. It must remain usable with both plain 1990s-style Utility presentation and more expressive Editorial presentation, independently of color scheme, gloss, shadows, radii, and motion.
 
 This requirement is an **evaluation target** until a reviewed RFC and accepted ADR change stable contracts. It does not immediately change the current compact Utility default or the currently published six-value Chroma scale.
 

@@ -1,4 +1,4 @@
-# QART-0011 — Dubnium-referenced Utility default
+# QART-0011 — Micrantha instance visual direction
 
 - **Status:** Resolved into proposed [RFC-0011](RFC-0011-dubnium-utility-default.md); not accepted as a contract
 - **Date:** 2026-12-08
@@ -6,7 +6,9 @@
 
 ## Question
 
-How should the default Utility presentation express the visual character of the current Dubnium homepage without confusing product identity with reusable UI semantics or breaking existing consumers?
+How should the Micrantha instance's default Utility expression follow the current Dubnium homepage while preserving Phyllotaxis's Craigslist-inspired foundation and reusable semantic interfaces?
+
+Craigslist and the late-1990s web remain inspirations for Phyllotaxis itself: direct, lightweight, content-first, native-affordance-oriented presentation with modern capability. Dubnium is the visual reference for the **Micrantha instance of Phyllotaxis**, not a replacement for that foundation or a new semantic profile. Here, instance means an organization's chosen composition and visual values using supported seams; it is not a new runtime carrier, public API, plugin or host-name-based profile selection. Micrantha's Utility expression should naturally reproduce Dubnium's intentional section rhythm, muted rounded groups and flat dense regions through shared instance-level composition rather than per-site overrides. Other instances need not reproduce Micrantha's appearance.
 
 ## Evidence and changed assumption
 
@@ -14,8 +16,8 @@ The [current reference source](https://github.com/hackelia-micrantha/dubnium-com
 
 ## Alternatives
 
-1. Keep all presentation local: least contract change, but repeated local CSS defeats the intended shared default.
-2. Revise Utility composition guidance, reuse the current scale and primitives, and qualify only the missing reusable surface semantics: recommended.
+1. Keep all presentation per-site: least contract change, but repeated local CSS defeats a coherent Micrantha instance.
+2. Define Micrantha's instance-level direction using existing profile, scale and primitive seams; qualify only missing shared semantics when independently justified: recommended. Keep the framework baseline intact.
 3. Introduce a Dubnium/material profile: rejected because visual profiles follow content/task, not host or ornament.
 4. Add a general palette, density scale, Card API and effects catalog: rejected as disproportionate; changes multiple stable contracts without demonstrated need.
 

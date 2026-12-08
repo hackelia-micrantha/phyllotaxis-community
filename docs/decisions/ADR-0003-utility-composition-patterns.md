@@ -7,7 +7,7 @@
 - **Supersedes:** None
 - **Superseded by:** None
 
-**Proposed partial successor (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md) would supersede rules 1–2's preferential flat-only/shared-separator direction; the remaining rules, evidence and compatibility remain valid. The original decision below is preserved; this successor takes effect only upon acceptance and landing.
+**Related proposed decision (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md). The framework composition baseline and Craigslist inspiration remain intact; the proposed Micrantha instance direction is an application of the existing deviation boundary, not a global supersession.
 
 ## Context
 

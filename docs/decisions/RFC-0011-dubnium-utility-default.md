@@ -1,4 +1,4 @@
-# RFC-0011 — Dubnium-referenced Utility default
+# RFC-0011 — Micrantha instance visual direction
 
 - **Status:** Proposed; not accepted, implemented or released
 - **Date:** 2026-12-08
@@ -8,9 +8,9 @@
 
 ## Outcome and reference
 
-The default Utility profile should make the visual character of [Dubnium](https://dubnium.micrantha.com/) natural to express without a site-specific theme or recurring visual overrides. Use the [pinned homepage source](https://github.com/hackelia-micrantha/dubnium-community/blob/f9d7df8d155b2fbf01369b3407253e0680235d7b/site/index.html) for review, not an unversioned screenshot. This source is light-only; a dark equivalent is a candidate, not observed reference behavior. Live rendering and independent visual evaluation are outstanding.
+The Micrantha instance's default Utility expression should make the visual character of [Dubnium](https://dubnium.micrantha.com/) natural to express without recurring per-site overrides. Craigslist and the late-1990s web remain inspirations for Phyllotaxis itself: direct, lightweight, content-first, native-affordance-oriented presentation with modern capability. Dubnium is the visual reference for the **Micrantha instance of Phyllotaxis**, not a replacement for that foundation or a new semantic profile. Here, instance means an organization's chosen composition and visual values using supported seams; it is not a new runtime carrier, public API, plugin or host-name-based profile selection. Micrantha's Utility expression should naturally reproduce Dubnium's intentional section rhythm, muted rounded groups and flat dense regions through shared instance-level composition rather than per-site overrides. Other instances need not reproduce Micrantha's appearance. Use the [pinned homepage source](https://github.com/hackelia-micrantha/dubnium-community/blob/f9d7df8d155b2fbf01369b3407253e0680235d7b/site/index.html) for review, not an unversioned screenshot. This source is light-only; a dark equivalent is a candidate, not observed reference behavior. Live rendering and independent visual evaluation are outstanding.
 
-| Reference observation | Proposed shared treatment |
+| Reference observation | Proposed Micrantha treatment |
 | --- | --- |
 | System sans, monospace labels, neutral canvas, recognizable links | Retain Chroma Utility typography and colors |
 | Major sections use 2rem block padding | Deliberate major-region separation with existing xl spacing; account for adjacent padding rather than double-counting |
@@ -22,11 +22,11 @@ The default Utility profile should make the visual character of [Dubnium](https:
 
 Do not infer persistent gloss, bevel, shadow or gradient from this reference. They remain optional advisory treatments rather than required defaults.
 
-## Proposed replacement rule
+## Proposed instance rule
 
-On acceptance, replace the Craigslist/flat-first preference in the [visual directive](../architecture/visual-directive.md) and [visual profiles](../architecture/visual-profiles.md) with:
+Keep the Craigslist-inspired framework baseline in the [visual directive](../architecture/visual-directive.md) and [visual profiles](../architecture/visual-profiles.md). Add the Micrantha-specific direction:
 
-> Utility is the default, Dubnium-referenced, content-first visual character: clear native affordances, intentional section separation, selective muted and rounded content surfaces, and flat secondary or dense information regions. Use space and hierarchy before additional effects. Minimal document-like compositions remain valid when suited to the task. Utility and Editorial share the same accessibility and semantic floor.
+> Micrantha's Utility expression follows Dubnium: clear native affordances, intentional section separation, selective muted and rounded content surfaces, and flat secondary or dense information regions. Space and hierarchy precede additional effects. Minimal document-like compositions remain valid when suited to the task. Both profiles share the same accessibility and semantic floor.
 
 Keep Utility as the implicit profile; Editorial is still selected by the publishing task, not by a desire for decoration. Neither profile is a site brand. Preserve existing scheme carriers and system preference. Do not force light mode to match the reference.
 
@@ -43,16 +43,16 @@ This is deliberately a contract-direction candidate, not an accepted new compone
 
 | Existing authority | Proposed disposition |
 | --- | --- |
-| [ADR-0003](ADR-0003-utility-composition-patterns.md) | Supersede only the unconditional preference for flat-only hierarchy/shared separators over selective rounded content groups. Preserve native affordances, system fonts, explicit states, technical-content profile selection, evidence before API promotion, and advisory diagnostics. |
-| [ADR-0008](ADR-0008-dimensional-utility-advisory-guidance.md) | Preserve the historical advisory-only verdict, counterexamples, and all limits on excessive dimensional stacking and false affordance. A successor may promote only demonstrated default composition patterns; gloss/bevel/shadow remain advisory, not stable exports. |
+| [ADR-0003](ADR-0003-utility-composition-patterns.md) | Preserve the framework baseline and all existing rules; Micrantha's composition direction is a bounded instance-level expression under the existing deviation boundary. No global supersession. |
+| [ADR-0008](ADR-0008-dimensional-utility-advisory-guidance.md) | Preserve the historical advisory-only verdict, counterexamples, and all limits on excessive dimensional stacking and false affordance. Instance-level direction is not stable API promotion; gloss/bevel/shadow remain advisory, not stable exports. |
 | [SPACE-001](../requirements/spatial-rhythm.md) | Preserve first-class negative space, relationship ownership, compact controls, compatibility, reflow and evidence requirements. Do not use this correction to declare the proposed requirement fulfilled. |
 | [RFC-0009](RFC-0009-spatial-rhythm.md) | Keep the opt-in section-role proposal unaccepted. Test the existing scale first; defer any new section token or density interface to the existing consumer evidence and decision gate. |
 
-The earlier flat Dubnium source remains useful as a control. Existing minimal consumers do not become nonconforming or subject to automatic restyling. Upon acceptance, update the live directive and profile text, add explicit partial-supersession links in the old ADRs, and record the accepted scope in the successor ADR. Until then the old records govern.
+The earlier flat Dubnium source remains useful as a control. Existing minimal consumers do not become nonconforming or subject to automatic restyling. Upon acceptance, add the Micrantha instance direction to the directive and profile text, preserve the original ADRs with related-decision links, and record the bounded scope in ADR-0010. Until then the old records govern.
 
 ## Qualification and acceptance
 
-- Reuse the existing gallery and browser evidence harnesses, retaining static reference vs actual package distinction. Compare current control, pinned Dubnium reference, and a package-backed candidate with equivalent native content; record exact source identities, screenshots and layout metrics. Do not put unpublished implementation in public CI or the public gallery.
+- Reuse the existing gallery and browser evidence harnesses, retaining static reference vs actual package distinction. Compare the unchanged framework control, pinned Dubnium reference, and a Micrantha instance package-backed candidate with equivalent native content; record exact source identities, screenshots and layout metrics. Do not put unpublished implementation in public CI or the public gallery.
 - Compare Utility and Editorial in light/dark at 320, 375, 768 and 1280 CSS px; verify default without profile attributes and explicit Utility equivalence. Include major-section grouping, repeated groups, prose, dense status/table content, keyboard focus and visible link states. Evaluate section spacing separately from insets, and avoid compounded nested gaps.
 - Preserve [accessibility](../requirements/accessibility.md), [ADR-0004](ADR-0004-accessibility-capability-floor.md) and [interaction motion](../architecture/interaction-motion.md). Verify text and interactive-state contrast against actual tinted backgrounds, forced colors, reduced motion, reflow, text spacing and text growth; distinguish simulated scaling from real zoom. Missing physical Safari, assistive-technology or human scanability evidence remains outstanding, not passed. Preserve #98 and #63.
 - Compare bundle/layout cost using existing [PERF-001](../requirements/performance.md) evidence plans where relevant; no new infrastructure.
@@ -61,4 +61,4 @@ The earlier flat Dubnium source remains useful as a control. Existing minimal co
 
 ## Exit condition
 
-A reviewed successor decision identifies exactly which default composition rules may change, which existing interfaces suffice, which surface semantics (if any) require a separately specified public interface, and which qualification gates remain. The desired appearance is delivered only when the actual package candidate is rendered and independently qualified, not when this document is written.
+A reviewed decision identifies which instance-level composition rules apply, which existing interfaces suffice, which surface semantics (if any) require a separately specified public interface, and which qualification gates remain. The desired appearance is delivered only when the actual package candidate is rendered and independently qualified, not when this document is written.
