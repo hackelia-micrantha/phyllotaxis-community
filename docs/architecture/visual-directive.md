@@ -50,6 +50,18 @@ These are defaults, not absolute prohibitions. A deviation should correspond to 
 
 [ADR-0008 — Advisory dimensional Utility composition](../decisions/ADR-0008-dimensional-utility-advisory-guidance.md) documents **non-binding review questions** for rare, product-owned tint, shallow elevation and similar treatments. It does not change this flat-first default, create a third visual profile, require decoration, introduce stable Chroma/Lamina APIs, or authorize automatic migration. The accepted accessibility and interaction-motion contracts remain governing.
 
+## Single-enclosure composition
+
+**Proposed refinement; effective only after [ADR-0011](../decisions/ADR-0011-single-enclosure.md) is accepted and qualified.**
+
+Across Utility and Editorial, a content group may have zero or one decorative visual enclosure along a content ancestor path. Structural HTML and layout nesting are unrestricted: nested sections, grids and stacks need not have visual chrome. Do not place a separately boxed content group inside another boxed content group; choose the meaningful outer or inner boundary and remove the redundant treatment. Adjacent peer enclosures and shared table/grid separators remain valid when justified. Space, headings and alignment should distinguish internal concepts before another border is considered.
+
+A visual enclosure is a perceptible enclosing surface, whether formed by a perimeter border, contrasting fill, outline, shadow, bevel or their combination. Several treatments on the same single surface count as one enclosure, not several; a page canvas, image boundary intrinsic to its media, or isolated separator is not automatically a decorative enclosure. Actual buttons are the explicit interactive exception. Preserve necessary native input/control boundaries, focus indicators and accessibility/state treatments; these are functional affordances, not permission for decorative wrappers. A static card must not acquire false interactivity.
+
+For Micrantha instance composition, use consistent ordinary border width, style and the existing scheme-aware border color role. Keep accessibility and state-specific treatments separate. Prefer a coherent, softer radius scale rather than unrelated local values. Candidate values for paired review are defined in [RFC-0012](../decisions/RFC-0012-single-enclosure.md); they are not new stable Chroma roles or framework defaults.
+
+Apply the rule to new or materially revised compositions after acceptance. Existing accepted layouts are not automatically invalidated or migrated. Interpretive review remains human-led; no fail-closed heuristic or automated rewrite is implied.
+
 ## Interaction motion
 
 The prohibition on ornamental animation does not prohibit restrained interaction feedback. Motion may reinforce an interaction or state that already exists semantically; it must not create the appearance of interactivity on static content.

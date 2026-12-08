@@ -9,6 +9,8 @@
 
 **Related owner-accepted decision (2026-12-08; effective upon qualified landing):** [ADR-0010](ADR-0010-dubnium-utility-default.md). The framework composition baseline and Craigslist inspiration remain intact; the Micrantha instance direction is an application of the existing deviation boundary, not a global supersession.
 
+**Proposed related refinement:** [RFC-0012](RFC-0012-single-enclosure.md) and [draft ADR-0011](ADR-0011-single-enclosure.md) distinguish visual enclosures from structural nesting. This link does not change the historical decision or its evidence before qualified acceptance.
+
 ## Context
 
 Phyllotaxis already defines Utility as the default semantic visual profile: plain, direct, information-dense, browser-native in character, and modern in accessibility/capability.

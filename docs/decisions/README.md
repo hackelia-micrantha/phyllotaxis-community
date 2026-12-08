@@ -48,3 +48,7 @@ Delivery issues may remain private when they expose implementation details, but 
 - [QART-0011 — Micrantha instance visual direction](QART-0011-dubnium-utility-default.md) — alternatives resolved into RFC-0011 and ADR-0010.
 - [RFC-0011 — Micrantha instance visual direction](RFC-0011-dubnium-utility-default.md) — composition direction accepted by ADR-0010, retaining the framework baseline.
 - [ADR-0010 — Micrantha instance visual direction](ADR-0010-dubnium-utility-default.md) — owner-accepted instance direction, effective upon qualified landing; no framework-wide supersession, new stable API or implemented appearance.
+
+- [QART-0012 — Single-enclosure composition](QART-0012-single-enclosure.md) — owner-directed problem and alternatives; exact visual values remain candidates.
+- [RFC-0012 — Single-enclosure composition and consistent borders](RFC-0012-single-enclosure.md) — proposed shared composition rule and Micrantha instance rounding; no stable API changes.
+- [ADR-0011 — Single-enclosure composition](ADR-0011-single-enclosure.md) — draft decision, not effective before qualified acceptance.

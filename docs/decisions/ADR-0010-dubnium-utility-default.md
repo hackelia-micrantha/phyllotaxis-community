@@ -7,6 +7,8 @@
 - **Supersedes:** None; [ADR-0003](ADR-0003-utility-composition-patterns.md) and [ADR-0008](ADR-0008-dimensional-utility-advisory-guidance.md) remain governing
 - **Proposal:** [RFC-0011](RFC-0011-dubnium-utility-default.md); alternatives in [QART-0011](QART-0011-dubnium-utility-default.md)
 
+**Proposed related refinement:** [RFC-0012](RFC-0012-single-enclosure.md) and [draft ADR-0011](ADR-0011-single-enclosure.md) distinguish visual enclosures from structural nesting. This link does not change the historical decision or its evidence before qualified acceptance.
+
 ## Context
 
 One useful [Dubnium example](https://github.com/hackelia-micrantha/dubnium-community/blob/f9d7df8d155b2fbf01369b3407253e0680235d7b/site/index.html) demonstrates intentional major-section rhythm, selective muted rounded capability groups, flat secondary regions and familiar links. It differs from the historical flat Dubnium control used for ADR-0008; both observations remain valid for their respective revisions. The source is light-only; no dark visual equivalence or independent human visual approval has been demonstrated. [QART-0011](QART-0011-dubnium-utility-default.md#evidence-and-changed-assumption) also records Digitalis, Envuscator and CONTENTPKG source evidence. The examples have complementary strengths and limitations; none is normative.

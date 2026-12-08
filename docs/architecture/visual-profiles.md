@@ -200,6 +200,10 @@ Do not infer content ownership from profile selection.
 
 Where the same subject appears on both sites, prefer distinct content roles and cross-linking over full duplication. Detailed cross-posting and canonical-URL mechanics remain a publishing concern tracked separately in #7 rather than a Phyllotaxis component API.
 
+## Composition restraint
+
+The [proposed single-enclosure refinement](visual-directive.md#single-enclosure-composition) applies equally to Utility and Editorial once accepted. Structural nesting is not decorative nesting. A richer profile does not justify redundant visual boxes; Micrantha instance rounding remains a separate value choice, not a profile-selection reason.
+
 ## Shared requirements
 
 Both profiles retain the same modern capability floor:
