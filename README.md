@@ -39,6 +39,8 @@ Phyllotaxis is one design system with bounded semantic profiles:
 - **Utility** — the default: minimal, direct, information-dense, and intentionally reminiscent of late-1990s web interfaces.
 - **Editorial** — a richer media/blog profile for long-form reading, narrative, and imagery.
 
+The [Micrantha instance direction](docs/decisions/ADR-0010-dubnium-utility-default.md) learns from Dubnium, Digitalis, Envuscator and CONTENTPKG without treating any example as canonical, while retaining Craigslist as a Phyllotaxis inspiration. This does not create a new profile or change the framework baseline.
+
 The rule is **1990s in visual character, not in capability**: semantic HTML, accessibility, responsiveness, security, modern browser behavior, and predictable interaction remain required.
 
 Read:

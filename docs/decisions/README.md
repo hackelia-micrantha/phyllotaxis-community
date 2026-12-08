@@ -44,3 +44,7 @@ Delivery issues may remain private when they expose implementation details, but 
 - [QART-0010 — Semantic text rhythm and build-time AI suggestions](QART-0010-semantic-text-rhythm.md) — resolved for native authoring guidance; evidence and optional suggestion research remain tracked separately.
 - [RFC-0010 — Native authored semantic text rhythm](RFC-0010-native-text-rhythm-guidance.md) — accepted as **non-binding authoring guidance only** by ADR-0009; no stable API proposed.
 - [ADR-0009 — Accept native authored text-rhythm guidance without new APIs](ADR-0009-native-text-rhythm-guidance.md) — accepted narrow decision; actual assistive-technology review remains outstanding.
+
+- [QART-0011 — Micrantha instance visual direction](QART-0011-dubnium-utility-default.md) — alternatives resolved into RFC-0011 and ADR-0010.
+- [RFC-0011 — Micrantha instance visual direction](RFC-0011-dubnium-utility-default.md) — composition direction accepted by ADR-0010, retaining the framework baseline.
+- [ADR-0010 — Micrantha instance visual direction](ADR-0010-dubnium-utility-default.md) — owner-accepted instance direction, effective upon qualified landing; no framework-wide supersession, new stable API or implemented appearance.

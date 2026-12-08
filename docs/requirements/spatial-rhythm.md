@@ -6,6 +6,8 @@
 - **Design issue:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 - **Options analysis:** [QART-0009](../decisions/QART-0009-spatial-rhythm.md)
 
+**Related owner-accepted decision (2026-12-08; effective upon qualified landing):** [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md) evaluates intentional major-region separation for the Micrantha instance using current values and primitives. SPACE-001 remains proposed; actual-consumer evidence and scale/API gates remain open.
+
 ## Intent
 
 **Space is a first-class design-system concern, not a collection of incidental margins.** Phyllotaxis should give designers and consumers a small, predictable vocabulary for intentional negative space, grouping, content breathing room, and information density.

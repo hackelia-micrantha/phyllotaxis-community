@@ -19,6 +19,10 @@ Editorial is not an exception that weakens that rule. It is a bounded, purpose-s
 
 Public APIs should use semantic profile names such as `utility` and `editorial`. Site or personal brand names such as `micrantha`, `craigslist`, or `ryanjennings` do not belong in stable Phyllotaxis contracts.
 
+## Instance direction
+
+**Instance direction under [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md), effective upon qualified landing:** The framework foundation remains unchanged. Micrantha's evolving instance expression uses the [visual directive](visual-directive.md) and draws on Dubnium, Digitalis, Envuscator and CONTENTPKG as non-normative examples. Instance identity is independent of Utility/Editorial profile selection; no new profile or runtime carrier is implied.
+
 ## Selection rule
 
 Profile selection follows the **primary user task and content model**, not the host name and not a desire for more decoration.

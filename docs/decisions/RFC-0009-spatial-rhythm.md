@@ -9,6 +9,8 @@
 - **Experimental browser evidence:** [Review plan](../architecture/spatial-rhythm-review-plan.md)
 - **Tracking:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 
+**Related owner-accepted decision (2026-12-08; effective upon qualified landing):** [ADR-0010](ADR-0010-dubnium-utility-default.md) prioritizes existing scale and composition for the Micrantha instance. The framework baseline and this opt-in section-role proposal remain unchanged; no new token or density carrier is implied.
+
 ## Proposal
 
 **Give major section separation an explicit, opt-in semantic role within existing Chroma/Venation ownership.** Use the accepted scale for ordinary peer gaps and keep component-internal insets within Lamina or consumer-owned surfaces. Do not create a Space subsystem, global density multiplier or new visual profile.
