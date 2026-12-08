@@ -21,7 +21,7 @@ Public APIs should use semantic profile names such as `utility` and `editorial`.
 
 ## Instance direction
 
-**Proposed [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md):** Craigslist and the late-1990s web remain inspirations for Phyllotaxis itself: direct, lightweight, content-first, native-affordance-oriented presentation with modern capability. Dubnium is the visual reference for the **Micrantha instance of Phyllotaxis**, not a replacement for that foundation or a new semantic profile. Here, instance means an organization's chosen composition and visual values using supported seams; it is not a new runtime carrier, public API, plugin or host-name-based profile selection. Micrantha's Utility expression should naturally reproduce Dubnium's intentional section rhythm, muted rounded groups and flat dense regions through shared instance-level composition rather than per-site overrides. Other instances need not reproduce Micrantha's appearance.
+**Proposed [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md):** The framework foundation remains unchanged. Micrantha's evolving instance expression uses the [visual directive](visual-directive.md) and draws on Dubnium, Digitalis, Envuscator and CONTENTPKG as non-normative examples. Instance identity is independent of Utility/Editorial profile selection; no new profile or runtime carrier is implied.
 
 ## Selection rule
 
