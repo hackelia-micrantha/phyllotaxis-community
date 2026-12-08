@@ -53,3 +53,12 @@ Where ADR-0006 says trusted publishing is configured before staging, this ADR su
 - [QART-0007 — First npm package bootstrap under trusted publishing](QART-0007-first-package-bootstrap.md)
 - [RFC-0007 — One-time npm package bootstrap for trusted publishing](RFC-0007-first-package-bootstrap.md)
 - npm staged publishing and trusted-publisher documentation current on 2026-10-07
+
+
+## Proposed bootstrap identity amendment — alpha.3 (2026-12-08)
+
+Subject to review and owner-approved adoption of this amendment and [ADR-0006](ADR-0006-public-package-distribution.md), the single unused first-package creation exception is limited to the newly qualified `@micrantha/phyllotaxis@0.1.0-alpha.3` artifact. It supersedes the alpha.2 bootstrap identity only when adopted. Earlier candidate tags, evidence and decisions remain historical; do not restage either retired candidate or reuse its digest.
+
+Before any interactive staging action, establish the accepted immutable source/tag and package identity, independently review the exact canonical tarball/evidence, verify its digest from durable private custody, and confirm the authenticated maintainer's current registry state unambiguously permits first-package bootstrap. A missing or ambiguous stage response is a stop condition, not permission to retry. A stage that already exists must be reconciled rather than duplicated. No credential or publication authority is widened.
+
+The owner must separately authorize the single staging effect for the new exact artifact. All staged-byte reconciliation, stage-only trusted-publisher binding, traditional-token restriction and separate human 2FA publication gates above remain unchanged. No staging, tag creation, token/configuration changes or publication is authorized by this proposal alone. After successful bootstrap, use the existing accepted stage-only OIDC workflow for later versions.

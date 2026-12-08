@@ -60,3 +60,8 @@ This does not change Phyllotaxis runtime, CLI, CSS, or consumer contracts. It ch
 - https://docs.npmjs.com/cli/v11/commands/npm-stage/
 - https://docs.npmjs.com/trusted-publishers/
 - https://github.blog/changelog/2026-10-02-npm-staged-publishing-now-supports-creating-new-packages/
+
+
+## First-candidate identity follow-up
+
+The historical alpha.2 sequence above is preserved. The proposed 2026-12-08 amendment to [ADR-0007](ADR-0007-first-package-bootstrap.md) identifies alpha.3 as the prospective successor under separate review, adoption and staging admission. The one-time exception and subsequent stage-only OIDC rule remain unchanged.

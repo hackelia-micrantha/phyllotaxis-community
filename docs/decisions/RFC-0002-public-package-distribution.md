@@ -368,3 +368,8 @@ This sequencing avoids treating publication-dependent evidence as a prerequisite
 - declaring a stable 1.0 API;
 - weakening the public-design/private-implementation split;
 - creating a second implementation in the community repository.
+
+
+## First-candidate identity follow-up
+
+The alpha.2 references in this RFC record the original accepted proposal. See the proposed 2026-12-08 identity amendment in [ADR-0006](ADR-0006-public-package-distribution.md) and [ADR-0007](ADR-0007-first-package-bootstrap.md) for the alpha.3 successor and its separate adoption and admission conditions. The distribution architecture and consumer qualification requirements are unchanged.
