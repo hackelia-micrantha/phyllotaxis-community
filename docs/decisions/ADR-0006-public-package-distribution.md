@@ -99,3 +99,12 @@ Revisit this decision if:
 - Community issue #25
 - Community PRs #44, #45, and #46
 - Private release issues `phyllotaxis#45`, `#65`, `#66`, `#67`, and first-consumer `#57`
+
+
+## Proposed first-release successor — alpha.3 (2026-12-08)
+
+This amendment proposes replacing the intended first public candidate, not the distribution architecture. The preserved alpha.1 and alpha.2 tags and historical evidence remain immutable; neither is to be rebuilt, moved, or represented as a published release. The original alpha.2 artifact is not presently available in verified custody. A newly qualified `@micrantha/phyllotaxis@0.1.0-alpha.3` candidate, with its own `v0.1.0-alpha.3` tag, source revision, public contract pin, tarball digest, SBOM, attestation and acceptance evidence, is the proposed successor. This amendment becomes operative only after review and owner-approved adoption; the previous alpha.2 authorization does not transfer automatically.
+
+Retain the first-consumer sequence and all authority boundaries in this ADR. The proposed candidate must include the post-alpha.2 ArticleHeader reflow correction and be independently reviewed against its own evidence; the historical limited alpha.2 accessibility disposition does not apply to alpha.3. Before stage admission, verify the exact tarball and evidence in durable private custody independent of expiring CI artifacts. Retain a recovery-verifiable copy and record its digest and custody/read-back receipt in the private release record. Do not publish private source, evidence bundles or credentials.
+
+[ADR-0007](ADR-0007-first-package-bootstrap.md) specializes the one-time first-package bootstrap. Adoption of this amendment does not authorize tagging, staging, trusted-publisher configuration, token changes, publication, or deployment; each remains subject to its own admission and owner authority. Anonymous exact-version integrity and actual-consumer qualification remain required after publication.
