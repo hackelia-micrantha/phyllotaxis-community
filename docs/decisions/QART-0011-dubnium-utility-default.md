@@ -1,6 +1,6 @@
 # QART-0011 — Micrantha instance visual direction
 
-- **Status:** Resolved into proposed [RFC-0011](RFC-0011-dubnium-utility-default.md); not accepted as a contract
+- **Status:** Resolved into [RFC-0011](RFC-0011-dubnium-utility-default.md) and owner-accepted [ADR-0010](ADR-0010-dubnium-utility-default.md); composition direction only, effective upon qualified landing
 - **Date:** 2026-12-08
 - **Tracking:** [Spatial rhythm #79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 
@@ -28,4 +28,4 @@ These are source observations, not proof of installed package integration, visua
 3. Introduce a Dubnium/material profile: rejected because visual profiles follow content/task, not host or ornament.
 4. Add a general palette, density scale, Card API and effects catalog: rejected as disproportionate; changes multiple stable contracts without demonstrated need.
 
-The direction is owner-selected; exact shared surface interface and visual/accessibility qualification remain open. RFC-0011 narrows the next decision. The existing ADRs continue to govern until a reviewed successor is accepted.
+The direction is owner-accepted in ADR-0010; exact shared surface interfaces and visual/accessibility qualification remain open. The existing framework ADRs continue to govern without supersession.

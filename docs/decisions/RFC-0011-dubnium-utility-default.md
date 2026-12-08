@@ -1,10 +1,10 @@
 # RFC-0011 — Micrantha instance visual direction
 
-- **Status:** Proposed; not accepted, implemented or released
+- **Status:** Composition direction accepted by the owner in [ADR-0010](ADR-0010-dubnium-utility-default.md); effective upon qualified landing; not implemented or released
 - **Date:** 2026-12-08
 - **Alternatives:** [QART-0011](QART-0011-dubnium-utility-default.md)
 - **Tracking:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79), [#87](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/87), [#101](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/101)
-- **Decision gate:** Proposed [ADR-0010](ADR-0010-dubnium-utility-default.md) awaits independent review, owner acceptance and landing before implementation; this proposal does not change the currently accepted defaults.
+- **Decision gate:** [ADR-0010](ADR-0010-dubnium-utility-default.md) records owner acceptance of the instance direction only. Independent exact-head qualification and landing remain required before any separate implementation authority; framework defaults remain unchanged.
 
 ## Outcome and design evidence
 
@@ -22,7 +22,7 @@ The objective is a coherent, evolving Micrantha Utility expression without recur
 
 Other examples provide different useful treatments; see the [comparative source evidence in QART-0011](QART-0011-dubnium-utility-default.md#evidence-and-changed-assumption). Dubnium does not establish persistent gloss, bevel, shadow or gradient; the richer Digitalis, Envuscator and CONTENTPKG examples do not make those effects mandatory either. They remain selective advisory treatments rather than required defaults.
 
-## Proposed instance rule
+## Instance rule
 
 Keep the Craigslist-inspired framework baseline in the [visual directive](../architecture/visual-directive.md) and [visual profiles](../architecture/visual-profiles.md). Add the Micrantha-specific direction:
 
@@ -48,7 +48,7 @@ This is deliberately a contract-direction candidate, not an accepted new compone
 | [SPACE-001](../requirements/spatial-rhythm.md) | Preserve first-class negative space, relationship ownership, compact controls, compatibility, reflow and evidence requirements. Do not use this correction to declare the proposed requirement fulfilled. |
 | [RFC-0009](RFC-0009-spatial-rhythm.md) | Keep the opt-in section-role proposal unaccepted. Test the existing scale first; defer any new section token or density interface to the existing consumer evidence and decision gate. |
 
-The earlier flat Dubnium source remains useful as a control. Existing minimal consumers do not become nonconforming or subject to automatic restyling. Upon acceptance, add the Micrantha instance direction to the directive and profile text, preserve the original ADRs with related-decision links, and record the bounded scope in ADR-0010. Until then the old records govern.
+The earlier flat Dubnium source remains useful as a control. Existing minimal consumers do not become nonconforming or subject to automatic restyling. ADR-0010 records the bounded instance direction; the directive and profile text add it while preserving the original ADRs with related-decision links. The instance direction takes effect upon qualified landing; the existing framework decisions remain governing.
 
 ## Qualification and acceptance
 

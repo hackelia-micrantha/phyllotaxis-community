@@ -9,7 +9,7 @@
 - **Experimental browser evidence:** [Review plan](../architecture/spatial-rhythm-review-plan.md)
 - **Tracking:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 
-**Related proposed decision (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md) prioritizes existing scale and composition for the Micrantha instance. The framework baseline and this opt-in section-role proposal remain unchanged; no new token or density carrier is implied.
+**Related owner-accepted decision (2026-12-08; effective upon qualified landing):** [ADR-0010](ADR-0010-dubnium-utility-default.md) prioritizes existing scale and composition for the Micrantha instance. The framework baseline and this opt-in section-role proposal remain unchanged; no new token or density carrier is implied.
 
 ## Proposal
 

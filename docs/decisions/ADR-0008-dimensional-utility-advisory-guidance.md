@@ -7,7 +7,7 @@
 - **Supersedes:** None
 - **Superseded by:** None
 
-**Related proposed decision (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md). The historical advisory-only decision remains unchanged. The proposed instance-level direction does not promote stable material APIs or certify the earlier evidence.
+**Related owner-accepted decision (2026-12-08; effective upon qualified landing):** [ADR-0010](ADR-0010-dubnium-utility-default.md). The historical advisory-only decision remains unchanged. The instance-level direction does not promote stable material APIs or certify the earlier evidence.
 
 ## Context
 

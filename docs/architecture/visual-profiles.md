@@ -21,7 +21,7 @@ Public APIs should use semantic profile names such as `utility` and `editorial`.
 
 ## Instance direction
 
-**Proposed [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md):** The framework foundation remains unchanged. Micrantha's evolving instance expression uses the [visual directive](visual-directive.md) and draws on Dubnium, Digitalis, Envuscator and CONTENTPKG as non-normative examples. Instance identity is independent of Utility/Editorial profile selection; no new profile or runtime carrier is implied.
+**Instance direction under [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md), effective upon qualified landing:** The framework foundation remains unchanged. Micrantha's evolving instance expression uses the [visual directive](visual-directive.md) and draws on Dubnium, Digitalis, Envuscator and CONTENTPKG as non-normative examples. Instance identity is independent of Utility/Editorial profile selection; no new profile or runtime carrier is implied.
 
 ## Selection rule
 
