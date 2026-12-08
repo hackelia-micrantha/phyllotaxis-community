@@ -36,10 +36,10 @@ See [UPSTREAM.md](UPSTREAM.md) for the repository-boundary and authority rules.
 
 Phyllotaxis is one design system with bounded semantic profiles:
 
-- **Utility** — the default: minimal, direct, information-dense, and intentionally reminiscent of late-1990s web interfaces.
+- **Utility** — the default: direct, task-oriented, with deliberate section rhythm and selective muted surfaces in the proposed [Dubnium-referenced direction](docs/decisions/ADR-0010-dubnium-utility-default.md). The existing accepted main contract remains in force until the successor is accepted and landed.
 - **Editorial** — a richer media/blog profile for long-form reading, narrative, and imagery.
 
-The rule is **1990s in visual character, not in capability**: semantic HTML, accessibility, responsiveness, security, modern browser behavior, and predictable interaction remain required.
+The capability floor is unchanged: semantic HTML, accessibility, responsiveness, security, modern browser behavior, and predictable interaction remain required.
 
 Read:
 - [Visual directive](docs/architecture/visual-directive.md)

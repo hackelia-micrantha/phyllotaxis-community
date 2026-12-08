@@ -1,20 +1,18 @@
 # Phyllotaxis visual directive
 
-Status: **Accepted**
-
-**Proposed revision:** [RFC-0011](../decisions/RFC-0011-dubnium-utility-default.md) evaluates Dubnium as the default Utility composition reference. This accepted directive remains in force until a successor decision is accepted.
+Status: **Proposed replacement under [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md); current accepted main directive governs until acceptance and landing.**
 
 ## Goal
 
-Phyllotaxis should default to a **minimal, utilitarian, late-1990s web aesthetic**, with Craigslist as a useful reference point for visual restraint and information density.
+Phyllotaxis should default to the visual character of [Dubnium](https://dubnium.micrantha.com/), using the [pinned reference](https://github.com/hackelia-micrantha/dubnium-community/blob/f9d7df8d155b2fbf01369b3407253e0680235d7b/site/index.html) as evidence of intentional space, selective muted surfaces and direct native affordances, not site-specific branding.
 
 This default is the **Utility** visual profile. Phyllotaxis may also define bounded purpose-specific profiles, beginning with **Editorial** for genuine long-form/media surfaces. See [`visual-profiles.md`](visual-profiles.md).
 
 The governing Utility rule is:
 
-> **1990s in visual character, not in capability.**
+> **Utility is the default, Dubnium-referenced, content-first visual character: clear native affordances, intentional section separation, selective muted and rounded content surfaces, and flat secondary or dense information regions. Use space and hierarchy before additional effects. Minimal document-like compositions remain valid when suited to the task. Utility and Editorial share the same accessibility and semantic floor.**
 
-Utility surfaces should look intentionally plain, direct, lightweight, and content-first while retaining modern semantics, accessibility, responsiveness, security, and interaction quality.
+Retain modern semantics, accessibility, responsiveness, security and interaction quality.
 
 The existence of Editorial does not turn visual profile choice into arbitrary theming. Utility remains the default; a richer profile requires a concrete content/task reason.
 
@@ -25,28 +23,28 @@ For Utility, prefer:
 - system and browser-native typography;
 - obvious text links and familiar browser affordances;
 - restrained colour use with strong link and state distinction;
-- flat low-chroma surface variation when it materially improves scanning between adjacent regions;
-- compact, readable information density;
+- selective low-chroma, bounded rounded groups where they materially improve scanning;
+- compact readable information density within controls and dense operational content, with deliberate separation between major regions;
 - simple borders and separators where structure needs reinforcement;
 - natural document flow and intrinsic layout;
-- small amounts of reusable spacing rather than large decorative whitespace;
+- intentional negative space using existing Chroma values and Venation relationships rather than arbitrary or compounded margins;
 - controls whose purpose is visible without ornamental styling;
 - pages that remain understandable when CSS is reduced or partially unavailable.
 
 Avoid by default:
 
 - decorative gradients;
-- glass, blur, glow, and elevation effects;
-- rounded-card layouts as a general page-composition pattern;
+- glass, blur, glow, and unnecessary elevation effects;
+- indiscriminate rounded-card wrappers for ordinary content;
 - oversized hero sections;
 - ornamental animation or motion;
 - bespoke typography when system fonts are sufficient;
 - hidden navigation, icon-only controls, or styling that obscures native affordances;
 - visual complexity introduced only to make the interface appear contemporary.
 
-These are defaults, not absolute prohibitions. A deviation should correspond to a concrete semantic, usability, accessibility, editorial, or product requirement. Repeated coherent deviations should be considered for a named semantic profile rather than accumulated as local exceptions.
+These are defaults, not absolute prohibitions. A deviation should correspond to a concrete semantic, usability, accessibility, editorial, or product requirement. Repeated coherent composition needs should be reviewed within existing profiles and semantic seams, not treated as evidence for a cosmetic profile.
 
-[ADR-0008 — Advisory dimensional Utility composition](../decisions/ADR-0008-dimensional-utility-advisory-guidance.md) documents **non-binding review questions** for rare, product-owned tint, shallow elevation and similar treatments. It does not change this flat-first default, create a third visual profile, require decoration, introduce stable Chroma/Lamina APIs, or authorize automatic migration. The accepted accessibility and interaction-motion contracts remain governing.
+[ADR-0008 — Advisory dimensional Utility composition](../decisions/ADR-0008-dimensional-utility-advisory-guidance.md) retains its historical non-binding treatment guidance. The proposed ADR-0010 changes only the composition preference, not the advisory status of gloss, bevel, elevation or gradient, and does not create a third profile, stable Chroma/Lamina APIs or automatic migration. Accessibility and interaction-motion contracts remain governing.
 
 ## Interaction motion
 
@@ -61,7 +59,7 @@ The bounded cross-profile rules are defined in [Interaction motion](interaction-
 - `prefers-reduced-motion: reduce` removes non-essential movement while preserving visible state/focus feedback;
 - no new generic Lamina Card/Pill/Badge/Tag API or stable Chroma v1 motion roles are implied.
 
-Utility may use restrained flat section rhythm rather than monochrome presentation. Low-chroma adjacent surfaces can distinguish information regions while preserving square/simple borders, compact spacing, normal flow, and no elevation. Exact palettes remain consumer-owned unless separately promoted into Chroma.
+Utility may use flat secondary regions, muted bounded groups, or selective accent edges according to hierarchy. Normal flow, clear native semantics and compact internal spacing remain important. Exact product palette mappings remain consumer-owned unless separately promoted into Chroma. The proposed composition direction alone does not establish a shared surface interface.
 
 ## Visual profiles
 
@@ -84,11 +82,11 @@ Profile selection follows the primary task/content model, not the host name and 
 
 Chroma should make the Utility default inexpensive to express:
 
-- small semantic spacing and density scales;
+- existing semantic spacing scale, with deliberate major-region separation;
 - restrained surface and text palettes;
 - explicit link, visited-link, focus, disabled, selected, warning, and error states;
 - system-font-first Utility typography;
-- minimal border/radius/elevation tokens, with visually neutral defaults.
+- existing surface roles; any additional border/radius/tint/elevation roles require a separately specified and reviewed contract.
 
 Chroma also owns profile-specific value resolution for Editorial where justified, including typography roles, reading rhythm, surfaces, imagery treatment, light/dark values, and related semantic presentation values.
 
@@ -114,8 +112,8 @@ Lamina components should remain visually obvious and semantically direct:
 - links should look like links;
 - buttons should look actionable;
 - inputs should look editable;
-- headings and separators should communicate hierarchy without decorative containers;
-- cards, badges, pills, shadows, and radii should not become default wrappers for ordinary Utility content.
+- headings and separators should communicate hierarchy without requiring decorative containers;
+- selective bounded titled groups may reinforce hierarchy; cards, badges, pills, shadows and radii must not become indiscriminate wrappers for ordinary Utility content. A shared surface interface remains subject to evidence and contract review.
 
 Editorial may justify reusable article/media semantics and richer presentation, but those components must be promoted from real semantic/reuse evidence rather than introduced merely to encapsulate styling.
 
@@ -125,7 +123,7 @@ Migration tooling should prefer removing accidental visual complexity over mecha
 
 Cambium may classify an existing pattern as Utility, Editorial, or product-owned styling, but migration must not silently convert site-specific CSS into stable Phyllotaxis API. Profile-aware advisory checks may flag mechanically detectable Utility anti-patterns such as external webfonts, decorative gradients, blur/glass treatment, broad elevation, repeated large-radius content containers, and ornamental reveal motion; heuristic findings must not rewrite code automatically.
 
-See [ADR-0003](../decisions/ADR-0003-utility-composition-patterns.md) and [Utility consumer evidence](utility-evidence.md) for the accepted decision and its evidence.
+See [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md) for the proposed successor direction, and [ADR-0003](../decisions/ADR-0003-utility-composition-patterns.md) and [Utility consumer evidence](utility-evidence.md) for the historical decision and evidence.
 
 ## Non-goals
 
@@ -150,7 +148,7 @@ Community-facing repositories must make the default visual direction and any sup
 
 The public contribution/design guidance should therefore restate the governing Utility rule and its modern-capability requirement rather than merely linking to this document. Organization-level community guidance may provide the shared public source, while repositories that maintain their own contribution guidance should repeat or explicitly reference that public source.
 
-The community default remains **Utility: 1990s in visual character, not in capability.** Editorial may be used for genuine long-form/media surfaces; it must not be interpreted as a generic “make this more modern” escape hatch.
+The proposed community default remains **Utility: Dubnium-referenced, content-first, intentional space and native affordances.** Editorial may be used for genuine long-form/media surfaces; it must not be interpreted as a generic “make this more modern” escape hatch.
 
 ## Review test
 
@@ -161,8 +159,8 @@ For Utility, when choosing between two designs that satisfy the same product and
 3. fewer wrappers;
 4. fewer effects;
 5. more obvious browser-native semantics;
-6. higher information density without harming readability.
+6. clear major-region separation and compact related content without harming readability.
 
 For Editorial, first require a real editorial/media task. Then prefer the smallest additional typography, imagery, hierarchy, and spacing vocabulary that materially improves reading or narrative comprehension.
 
-A default Phyllotaxis surface should feel closer to a well-maintained, highly usable document or classified listing than to a contemporary marketing site. An Editorial surface may be more expressive, but should still feel intentional, semantic, and restrained rather than decorative by default.
+A default Phyllotaxis surface should feel like the pinned Dubnium reference: structured and spacious where meaningful, compact where task density matters, and restrained rather than a contemporary marketing site. An Editorial surface may be more expressive, but should still feel intentional, semantic, and restrained rather than decorative by default.

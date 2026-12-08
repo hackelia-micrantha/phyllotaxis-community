@@ -1,8 +1,6 @@
 # Phyllotaxis visual profiles
 
-Status: **Accepted boundary; core Venation/Chroma/Lamina implementation and representative validation complete**  
-
-**Proposed revision:** [RFC-0011](../decisions/RFC-0011-dubnium-utility-default.md) evaluates a change to Utility's default visual character, not the profile boundary. The accepted profile selection and current guidance remain in force pending a successor decision.
+Status: **Accepted profile boundary; proposed Utility composition revision under [ADR-0010](../decisions/ADR-0010-dubnium-utility-default.md), pending acceptance and landing. Existing implementation validation does not establish the new appearance.**
 
 ## Decision
 
@@ -10,12 +8,12 @@ Phyllotaxis is one design system with multiple **semantic visual profiles**, not
 
 The initial profiles are:
 
-- **Utility** — the default profile: minimal, utilitarian, information-dense, and intentionally reminiscent of late-1990s web interfaces and Craigslist.
+- **Utility** — the default profile: Dubnium-referenced, content-first, with intentional section separation, selective muted rounded groups and flat dense regions.
 - **Editorial** — a richer media/blog profile for long-form reading, narrative, imagery, and publishing surfaces.
 
 The governing default remains:
 
-> **1990s in visual character, not in capability.**
+> **Space and hierarchy before additional effects; native affordances and modern capability throughout.**
 
 Editorial is not an exception that weakens that rule. It is a bounded, purpose-specific profile selected because a surface is genuinely editorial or media-oriented.
 
@@ -111,8 +109,8 @@ Prefer:
 
 - system/browser-native typography;
 - obvious links and controls;
-- compact readable information density;
-- restrained color, including bounded low-chroma section rhythm where it improves scanning;
+- intentional major-region separation with compact readable related content;
+- restrained color, including selective low-chroma rounded groups where they improve scanning;
 - simple borders and separators, including contiguous border-sharing information grids;
 - limited radii and elevation;
 - normal document flow;
@@ -225,7 +223,7 @@ When reviewing a visual-profile proposal:
 5. keep host/brand-specific identity outside reusable APIs;
 6. treat existing site CSS/framework structure as evidence, not contract;
 7. prefer the smallest profile-specific surface that satisfies the editorial need;
-8. for Utility, prefer flat section rhythm and shared separators over independent card chrome when visual grouping is needed.
+8. for Utility, choose intentional section rhythm, flat separators or selective bounded groups according to hierarchy; avoid indiscriminate card chrome.
 
 ## Current implementation status
 

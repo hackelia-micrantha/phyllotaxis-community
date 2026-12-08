@@ -47,3 +47,4 @@ Delivery issues may remain private when they expose implementation details, but 
 
 - [QART-0011 — Dubnium-referenced Utility default](QART-0011-dubnium-utility-default.md) — alternatives resolved into proposed RFC-0011.
 - [RFC-0011 — Dubnium-referenced Utility default](RFC-0011-dubnium-utility-default.md) — proposed; existing ADRs remain authoritative until an accepted successor decision.
+- [ADR-0010 — Dubnium-referenced default Utility composition](ADR-0010-dubnium-utility-default.md) — proposed successor direction; no accepted new API or shipped behavior. Pending independent review, owner acceptance and landing.

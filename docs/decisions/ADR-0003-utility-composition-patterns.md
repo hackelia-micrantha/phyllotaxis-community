@@ -7,7 +7,7 @@
 - **Supersedes:** None
 - **Superseded by:** None
 
-**Proposed successor (2026-12-08):** [RFC-0011](RFC-0011-dubnium-utility-default.md) evaluates a narrow revision of the flat-first preference using current Dubnium evidence. This decision remains accepted and unchanged until a successor ADR is accepted.
+**Proposed partial successor (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md) would supersede rules 1–2's preferential flat-only/shared-separator direction; the remaining rules, evidence and compatibility remain valid. The original decision below is preserved; this successor takes effect only upon acceptance and landing.
 
 ## Context
 

@@ -4,7 +4,7 @@
 - **Date:** 2026-12-08
 - **Alternatives:** [QART-0011](QART-0011-dubnium-utility-default.md)
 - **Tracking:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79), [#87](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/87), [#101](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/101)
-- **Decision gate:** Independent review and accepted successor ADR before implementation; this proposal does not change the currently accepted defaults.
+- **Decision gate:** Proposed [ADR-0010](ADR-0010-dubnium-utility-default.md) awaits independent review, owner acceptance and landing before implementation; this proposal does not change the currently accepted defaults.
 
 ## Outcome and reference
 

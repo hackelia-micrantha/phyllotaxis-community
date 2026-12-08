@@ -7,7 +7,7 @@
 - **Supersedes:** None
 - **Superseded by:** None
 
-**Proposed successor (2026-12-08):** [RFC-0011](RFC-0011-dubnium-utility-default.md) evaluates a new default composition direction. This historical advisory verdict, evidence and limitations remain intact; no stable material role is accepted by this note.
+**Proposed partial successor (2026-12-08):** [ADR-0010](ADR-0010-dubnium-utility-default.md) would supersede only the flat-first preference in rule 1 and related statements; advisory status, rules 2–8 and historical evidence remain unchanged. The original decision below is preserved; this successor takes effect only upon acceptance and landing.
 
 ## Context
 
