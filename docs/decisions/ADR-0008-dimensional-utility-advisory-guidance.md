@@ -7,6 +7,8 @@
 - **Supersedes:** None
 - **Superseded by:** None
 
+**Proposed successor (2026-12-08):** [RFC-0011](RFC-0011-dubnium-utility-default.md) evaluates a new default composition direction. This historical advisory verdict, evidence and limitations remain intact; no stable material role is accepted by this note.
+
 ## Context
 
 [ADR-0003](ADR-0003-utility-composition-patterns.md) and the accepted [Utility visual directive](../architecture/visual-directive.md) prefer flat, document-like presentation, shared separators, system typography, and explicit state text. They already allow a justified product-specific departure from the flat default. Repeated Digitalis and Envuscator examples use restrained tint, limited roundness, gradients and elevation; a separately pinned Dubnium Community example deliberately removes persistent dimensional decoration. The design decision is how to review this variation consistently, not whether to replace the default or create styling permission that did not exist.

@@ -7,6 +7,8 @@
 - **Supersedes:** None
 - **Superseded by:** None
 
+**Proposed successor (2026-12-08):** [RFC-0011](RFC-0011-dubnium-utility-default.md) evaluates a narrow revision of the flat-first preference using current Dubnium evidence. This decision remains accepted and unchanged until a successor ADR is accepted.
+
 ## Context
 
 Phyllotaxis already defines Utility as the default semantic visual profile: plain, direct, information-dense, browser-native in character, and modern in accessibility/capability.

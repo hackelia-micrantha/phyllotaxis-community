@@ -9,6 +9,8 @@
 - **Experimental browser evidence:** [Review plan](../architecture/spatial-rhythm-review-plan.md)
 - **Tracking:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 
+**Related proposal (2026-12-08):** [RFC-0011](RFC-0011-dubnium-utility-default.md) prioritizes existing scale/primitive composition for the default identity correction. This proposed opt-in section role remains unaccepted; no new token or density carrier is implied.
+
 ## Proposal
 
 **Give major section separation an explicit, opt-in semantic role within existing Chroma/Venation ownership.** Use the accepted scale for ordinary peer gaps and keep component-internal insets within Lamina or consumer-owned surfaces. Do not create a Space subsystem, global density multiplier or new visual profile.

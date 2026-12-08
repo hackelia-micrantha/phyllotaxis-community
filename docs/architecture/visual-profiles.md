@@ -2,6 +2,8 @@
 
 Status: **Accepted boundary; core Venation/Chroma/Lamina implementation and representative validation complete**  
 
+**Proposed revision:** [RFC-0011](../decisions/RFC-0011-dubnium-utility-default.md) evaluates a change to Utility's default visual character, not the profile boundary. The accepted profile selection and current guidance remain in force pending a successor decision.
+
 ## Decision
 
 Phyllotaxis is one design system with multiple **semantic visual profiles**, not a collection of site-specific themes.

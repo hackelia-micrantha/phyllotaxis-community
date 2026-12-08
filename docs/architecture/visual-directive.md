@@ -2,6 +2,8 @@
 
 Status: **Accepted**
 
+**Proposed revision:** [RFC-0011](../decisions/RFC-0011-dubnium-utility-default.md) evaluates Dubnium as the default Utility composition reference. This accepted directive remains in force until a successor decision is accepted.
+
 ## Goal
 
 Phyllotaxis should default to a **minimal, utilitarian, late-1990s web aesthetic**, with Craigslist as a useful reference point for visual restraint and information density.

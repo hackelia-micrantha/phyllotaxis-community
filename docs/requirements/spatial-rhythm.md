@@ -6,6 +6,8 @@
 - **Design issue:** [#79](https://github.com/hackelia-micrantha/phyllotaxis-community/issues/79)
 - **Options analysis:** [QART-0009](../decisions/QART-0009-spatial-rhythm.md)
 
+**Related proposal (2026-12-08):** [RFC-0011](../decisions/RFC-0011-dubnium-utility-default.md) tests whether current spatial values suffice for the Dubnium-referenced default. SPACE-001 remains proposed and its actual-consumer evidence gates remain open.
+
 ## Intent
 
 **Space is a first-class design-system concern, not a collection of incidental margins.** Phyllotaxis should give designers and consumers a small, predictable vocabulary for intentional negative space, grouping, content breathing room, and information density.

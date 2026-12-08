@@ -44,3 +44,6 @@ Delivery issues may remain private when they expose implementation details, but 
 - [QART-0010 — Semantic text rhythm and build-time AI suggestions](QART-0010-semantic-text-rhythm.md) — resolved for native authoring guidance; evidence and optional suggestion research remain tracked separately.
 - [RFC-0010 — Native authored semantic text rhythm](RFC-0010-native-text-rhythm-guidance.md) — accepted as **non-binding authoring guidance only** by ADR-0009; no stable API proposed.
 - [ADR-0009 — Accept native authored text-rhythm guidance without new APIs](ADR-0009-native-text-rhythm-guidance.md) — accepted narrow decision; actual assistive-technology review remains outstanding.
+
+- [QART-0011 — Dubnium-referenced Utility default](QART-0011-dubnium-utility-default.md) — alternatives resolved into proposed RFC-0011.
+- [RFC-0011 — Dubnium-referenced Utility default](RFC-0011-dubnium-utility-default.md) — proposed; existing ADRs remain authoritative until an accepted successor decision.
