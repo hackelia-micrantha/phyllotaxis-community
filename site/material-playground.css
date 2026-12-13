@@ -80,17 +80,24 @@
 .theme-switcher { border: 0; padding: 0; margin: 1.5rem 0 .75rem; }
 .theme-switcher legend { font-weight: 700; padding: 0 0 .8rem; }
 .theme-options { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
-.theme-options input { margin: 0 .1rem 0 0; accent-color: var(--link); }
+.theme-option { display: inline-flex; align-items: center; gap: .35rem; min-inline-size: 0; max-inline-size: 100%; }
+.theme-options input { margin: 0; flex: none; accent-color: var(--link); }
 .theme-options label {
-  display: inline-block;
-  padding: .55rem .95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  overflow-wrap: anywhere;
+  padding: .55rem .8rem;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--soft);
   color: var(--ink);
   cursor: pointer;
-  margin-inline-end: .65rem;
 }
+.theme-symbol { display: inline-block; flex: none; font-size: 1.65rem; line-height: 1; color: currentColor; }
+#mode-dark + label .theme-symbol { transform: rotate(180deg); }
 .theme-options input:checked + label { background: var(--paper); border-color: var(--link); box-shadow: inset 0 0 0 1px var(--link); font-weight: 700; }
 .theme-options input:focus-visible + label { outline: 3px solid var(--focus); outline-offset: 3px; }
 .subtle-note, .material-caption { color: var(--muted); font-size: .9rem; }
@@ -194,6 +201,7 @@
     border-color: CanvasText !important;
     box-shadow: none !important;
   }
+  .theme-symbol { color: CanvasText; }
   .theme-options input:checked + label { border-style: double !important; outline: 2px solid Highlight; }
   .material-action:focus-visible, .bevel-pill:focus-visible, .theme-options input:focus-visible + label { outline-color: Highlight !important; }
 }
