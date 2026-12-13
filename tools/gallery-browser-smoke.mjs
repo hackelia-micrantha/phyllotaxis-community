@@ -233,7 +233,18 @@ try {
         const style = getComputedStyle(grid);
         return {inner: innerWidth, scroll: document.documentElement.scrollWidth,
           cards: cards.length, columns: style.gridTemplateColumns.split(" ").length,
-          gap: parseFloat(style.columnGap), scripts: document.scripts.length};
+          gap: parseFloat(style.columnGap), scripts: document.scripts.length,
+          choices: [...document.querySelectorAll(".theme-option")].map(option => {
+            const input = option.querySelector("input");
+            const label = option.querySelector("label");
+            const symbol = label.querySelector(".theme-symbol");
+            const rect = label.getBoundingClientRect();
+            const inputRect = input.getBoundingClientRect();
+            return {id: input.id, label: label.htmlFor, text: label.textContent.trim(),
+              width: rect.width, height: rect.height, aligned: inputRect.top >= rect.top && inputRect.bottom <= rect.bottom,
+              symbol: symbol?.textContent, hidden: symbol?.getAttribute("aria-hidden"),
+              visible: symbol ? symbol.getBoundingClientRect().width > 0 : true};
+          })};
       `);
       record("material lab " + scheme + " " + width + "px viewport", layout.inner === width);
       record("material lab " + scheme + " " + width + "px no horizontal overflow",
@@ -241,6 +252,13 @@ try {
       record("material lab " + scheme + " roomy non-animated cards",
         layout.cards === 4 && layout.gap >= 20 && layout.columns === (width < 768 ? 1 : 2));
       record("material lab script-free", layout.scripts === 0);
+      record("native theme choices retain labels, 44px targets and paired layout",
+        layout.choices.length === 3 && layout.choices.every(c =>
+          c.label === c.id && c.width >= 44 && c.height >= 44 && c.aligned));
+      record("yin-yang choices retain visible text and decorative symbols",
+        layout.choices[0].text === "System" &&
+        layout.choices.slice(1).every(c => c.symbol === "☯︎" && c.hidden === "true" && c.visible &&
+          c.text.endsWith(c.id === "mode-light" ? "Light" : "Dark")));
     }
     await viewport(1280);
     const materials = await evalInPage(`
@@ -355,6 +373,22 @@ try {
     forcedThemes.dark.scheme === "dark" && forcedThemes.light.scheme === "light" &&
     forcedThemes.dark.paper !== forcedThemes.light.paper);
   record("system theme restores system scheme", forcedThemes.system.scheme === "light dark");
+  await media("dark");
+  await navigate(materialUrl);
+  const darkPreference = await evalInPage(`
+    const appearance = () => ({paper:getComputedStyle(document.body).backgroundColor,
+      scheme:getComputedStyle(document.documentElement).colorScheme});
+    const system = appearance();
+    document.getElementById("mode-light").click();
+    const light = appearance();
+    document.getElementById("mode-system").click();
+    return {system, light, restored:appearance()};
+  `);
+  record("explicit light overrides dark OS; System restores dark appearance",
+    darkPreference.system.scheme === "light dark" && darkPreference.light.scheme === "light" &&
+    darkPreference.light.paper !== darkPreference.system.paper &&
+    darkPreference.restored.paper === darkPreference.system.paper &&
+    darkPreference.restored.scheme === "light dark");
 
   await media("light", "reduce");
   await navigate(materialUrl);
