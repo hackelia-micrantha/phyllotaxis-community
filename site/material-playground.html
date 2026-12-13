@@ -34,17 +34,23 @@
           <p class="eyebrow">01 / Appearance</p>
           <h2 id="appearance-title">Try light and dark</h2>
         </div>
-        <p class="section-aside">A CSS-only switch. No JavaScript, tracking or saved preference.</p>
+        <p class="section-aside">Yin-yang appearance choices. No JavaScript, tracking or saved preference.</p>
       </div>
       <fieldset class="theme-switcher">
         <legend>Color appearance</legend>
         <div class="theme-options">
-          <input type="radio" id="mode-system" name="demo-theme" value="system" checked>
-          <label for="mode-system">System</label>
-          <input type="radio" id="mode-light" name="demo-theme" value="light">
-          <label for="mode-light">Light</label>
-          <input type="radio" id="mode-dark" name="demo-theme" value="dark">
-          <label for="mode-dark">Dark</label>
+          <div class="theme-option">
+            <input type="radio" id="mode-system" name="demo-theme" value="system" checked>
+            <label for="mode-system">System</label>
+          </div>
+          <div class="theme-option">
+            <input type="radio" id="mode-light" name="demo-theme" value="light">
+            <label for="mode-light"><span class="theme-symbol" aria-hidden="true">☯︎</span> Light</label>
+          </div>
+          <div class="theme-option">
+            <input type="radio" id="mode-dark" name="demo-theme" value="dark">
+            <label for="mode-dark"><span class="theme-symbol" aria-hidden="true">☯︎</span> Dark</label>
+          </div>
         </div>
       </fieldset>
       <p class="subtle-note">Choose a theme to compare the same materials. The selection applies to this page only.</p>
